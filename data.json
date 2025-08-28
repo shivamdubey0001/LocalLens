@@ -1,0 +1,24 @@
+{
+  "businesses": [
+    {
+      "id": 1,
+      "name": "Sharma General Store",
+      "category": "Grocery",
+      "address": "Near Bus Stand, Lucknow",
+      "phone": "+91-92xxxxxxx3",
+      "timing": "9 AM - 9 PM",
+      "rating": 4.5,
+      "reviews": ["Good service!", "Affordable rates"]
+    },
+    {
+      "id": 2,
+      "name": "City Hospital",
+      "category": "Healthcare",
+      "address": "Civil Lines, Kanpur",
+      "phone": "+91-91xxxxxx89",
+      "timing": "24 Hours",
+      "rating": 4.2,
+      "reviews": ["Clean and supportive staff", "Little expensive"]
+    }
+  ]
+}
